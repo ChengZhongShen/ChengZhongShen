@@ -13,6 +13,8 @@
   generation
   - **Stepper motor control** — RS-485 host tool for VSMD drivers
   ([vsmd-motor-control](https://github.com/ChengZhongShen/vsmd-motor-control))
+  - **Modbus instrument simulator** — multi-instrument Modbus TCP simulator with web console and log
+  replay  ([modbus-instrument-simulator](https://github.com/ChengZhongShen/modbus-instrument-simulator))
   - **NPI / sourcing** — component substitution and supplier development for instrument products
 
   ## Background
