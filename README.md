@@ -1,16 +1,27 @@
-## Hi there 👋
+  # Chengzhong Shen (沈成中)
 
-<!--
-**ChengZhongShen/ChengZhongShen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  Instrument automation engineer based in Shanghai. I build the software that talks to hardware — PC
+  control software, test systems, and factory data acquisition.
 
-Here are some ideas to get you started:
+  ## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  - **PC control software for instruments** — Python desktop tools (PyQt), Modbus RTU/TCP,
+  RS-232/485, USB
+  - **Factory data acquisition** — 200+ power meters polled over Modbus into real-time dashboards and
+  Excel reports
+  - **Automated test systems** — Modbus-TCP device control, pass/fail judgment, Excel report
+  generation
+  - **Stepper motor control** — RS-485 host tool for VSMD drivers
+  ([vsmd-motor-control](https://github.com/ChengZhongShen/vsmd-motor-control))
+  - **NPI / sourcing** — component substitution and supplier development for instrument products
+
+  ## Background
+
+  - Independent consultant (RiddleTech) since 2018 — Japanese & US instrument clients
+  - Molecular Devices / Danaher, 2011–2017 — manufacturing & VAVE engineering
+  - Oxford Instruments, 2006–2011 — XRF spectrometers
+  - MS Electronic & Communication Eng. (SJTU), BS Thermodynamic Eng. (Beihang)
+
+  ## Stack
+
+  Python · PyQt · pymodbus · Flask · pytest · pandas · Git
